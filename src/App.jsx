@@ -3,6 +3,7 @@ import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { FileText, Folder, FolderOpen, ChevronLeft, Github, Linkedin } from "lucide-react";
 import tree from "./generated/notes.json";
+import readme from "./readme.md?raw";
 import { Button } from "@/components/ui/button";
 import {
   Dialog,
@@ -165,13 +166,7 @@ export default function App() {
             <DialogDescription className="font-mono text-xs">~/README.md</DialogDescription>
           </DialogHeader>
           <div className="prose prose-sm max-w-none overflow-y-auto pr-2">
-            <h2>PKS Publication &amp; Blog</h2>
-            <p>Placeholder. The full README content goes here.</p>
-            <ul>
-              <li>What this indexing system is</li>
-              <li>How it is organized</li>
-              <li>How to navigate it</li>
-            </ul>
+            <ReactMarkdown remarkPlugins={[remarkGfm]}>{readme}</ReactMarkdown>
           </div>
         </DialogContent>
       </Dialog>
