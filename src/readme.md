@@ -6,7 +6,7 @@ The short version: I ran out of time, I don't want to overstate what I know, and
 
 ## Where the last two months went
 
-For a bit more than two months, most of my time and energy went into organizing a school event. I can produce proof for any of this if needed.
+For a bit more than two months, most of my time and energy went into our dako's Children's Worship Service anniversary. I can produce proof for any of this if needed.
 
 **Design.** I was responsible for most of the design work:
 
